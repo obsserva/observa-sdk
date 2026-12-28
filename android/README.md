@@ -34,7 +34,7 @@ Use only the publishable key in an app. Anyone can read the keys inside an app, 
 
 ## 2. Install
 
-From [JitPack](https://jitpack.io/#the1zozz/observa-sdks), in `settings.gradle.kts`:
+From [JitPack](https://jitpack.io/#obsserva/observa-sdks), in `settings.gradle.kts`:
 
 ```kotlin
 dependencyResolutionManagement {
@@ -50,7 +50,7 @@ and in the app's `build.gradle.kts`:
 
 ```kotlin
 dependencies {
-    implementation("com.github.the1zozz.observa-sdks:observa-android:<release>")
+    implementation("com.github.obsserva.observa-sdks:observa-android:<release>")
 }
 ```
 

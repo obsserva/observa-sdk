@@ -61,10 +61,10 @@ The page also shows a ready-to-paste snippet with your key and endpoint filled i
 ## 2. Install
 
 The SDK is not on the public npm registry yet. Install it from its file on the
-[GitHub release](https://github.com/the1zozz/observa-sdks/releases):
+[GitHub release](https://github.com/obsserva/observa-sdks/releases):
 
 ```sh
-npm install https://github.com/the1zozz/observa-sdks/releases/download/0.3.0/observa-web-0.7.0.tgz
+npm install https://github.com/obsserva/observa-sdks/releases/download/0.3.0/observa-web-0.7.0.tgz
 ```
 
 To build it yourself from this repository: `cd web && npm install && npm pack`, then
@@ -173,7 +173,7 @@ createApp(App).mount('#app');
 One tag in the page's `<head>`. It starts by itself:
 
 ```html
-<script src="https://cdn.jsdelivr.net/gh/the1zozz/observa-sdks@0.3.0/web/browser/observa.js"
+<script src="https://cdn.jsdelivr.net/gh/obsserva/observa-sdks@0.3.0/web/browser/observa.js"
         data-key="pk_prod_…" data-endpoint="https://observa.yourcompany.com"></script>
 ```
 

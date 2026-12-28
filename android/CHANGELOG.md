@@ -1,7 +1,7 @@
 # Android SDK changelog
 
 `observa-android` is released from the same tag as the other SDKs, through JitPack
-(`com.github.the1zozz.observa-sdks:observa-android:<tag>`). It keeps its own version number, sent with every event.
+(`com.github.obsserva.observa-sdks:observa-android:<tag>`). It keeps its own version number, sent with every event.
 
 ## 0.1.0 · not released yet
 

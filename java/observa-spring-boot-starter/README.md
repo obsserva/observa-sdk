@@ -6,7 +6,7 @@ Works with **Spring Boot 2.7, 3 and 4**, on Java 8, 11, 17 and 25. It is tested 
 
 ## 1. Add the dependency
 
-It is published on [JitPack](https://jitpack.io/#the1zozz/observa-sdks), with no account or token needed.
+It is published on [JitPack](https://jitpack.io/#obsserva/observa-sdks), with no account or token needed.
 
 Maven:
 
@@ -19,14 +19,14 @@ Maven:
 </repositories>
 
 <dependency>
-  <groupId>com.github.the1zozz.observa-sdks</groupId>
+  <groupId>com.github.obsserva.observa-sdks</groupId>
   <artifactId>observa-spring-boot-starter</artifactId>
   <version>0.4.0</version>
 </dependency>
 ```
 
 Gradle: `maven("https://jitpack.io")` in `repositories`, then
-`implementation("com.github.the1zozz.observa-sdks:observa-spring-boot-starter:0.4.0")`.
+`implementation("com.github.obsserva.observa-sdks:observa-spring-boot-starter:0.4.0")`.
 
 It brings the Java SDK with it. It does not bring Spring Boot: your application's own version is used.
 
