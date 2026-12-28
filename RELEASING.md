@@ -35,8 +35,8 @@ git tag -a 0.3.0 -m "Release 0.3.0" && git push origin 0.3.0
 
 ## After the tag
 
-1. **JitPack:** open `https://jitpack.io/#the1zozz/observa-sdks/0.3.0` and press *Get it*. The build log must end in
-   success, and `https://jitpack.io/com/github/the1zozz/observa-sdks/observa-java/0.3.0/observa-java-0.3.0.pom` must
+1. **JitPack:** open `https://jitpack.io/#obsserva/observa-sdks/0.3.0` and press *Get it*. The build log must end in
+   success, and `https://jitpack.io/com/github/obsserva/observa-sdks/observa-java/0.3.0/observa-java-0.3.0.pom` must
    answer 200.
 2. **The files:**
    ```sh
@@ -51,7 +51,7 @@ git tag -a 0.3.0 -m "Release 0.3.0" && git push origin 0.3.0
    - the Android library, `android/observa-android/build/outputs/aar/observa-android-release.aar`
      (`cd android && ./gradlew :observa-android:assembleRelease`).
 4. **Check as a stranger would**, with no token and a fresh cache:
-   - **iOS:** a new Swift package that depends on `https://github.com/the1zozz/observa-sdks` `from: "<tag>"` resolves
+   - **iOS:** a new Swift package that depends on `https://github.com/obsserva/observa-sdks` `from: "<tag>"` resolves
      and builds (`swift build`);
    - **Flutter:** a new app (`flutter create`) with the git dependency at the tag runs `flutter pub get`;
    - **Java:** a fresh Maven cache (`-Dmaven.repo.local=…`) builds `java/examples/quickstart` from JitPack;

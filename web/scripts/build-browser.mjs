@@ -13,6 +13,6 @@ await build({
   minify: true,
   target: ['es2019'],
   legalComments: 'none',
-  banner: { js: `/*! @observa/web ${version} · github.com/the1zozz/observa-sdks */` },
+  banner: { js: `/*! @observa/web ${version} · github.com/obsserva/observa-sdks */` },
   logLevel: 'warning',
 });

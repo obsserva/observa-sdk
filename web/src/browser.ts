@@ -2,7 +2,7 @@
  * The script-tag build, for pages without a bundler:
  *
  * ```html
- * <script src="https://cdn.jsdelivr.net/gh/the1zozz/observa-sdks@0.3.0/web/browser/observa.js"
+ * <script src="https://cdn.jsdelivr.net/gh/obsserva/observa-sdks@0.3.0/web/browser/observa.js"
  *         data-key="pk_…" data-endpoint="https://observa.example.com"></script>
  * ```
  *
