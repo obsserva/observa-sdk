@@ -3,7 +3,7 @@ description: >-
   Observa for Flutter apps: app opens, screens, errors, your own events and push notifications, on Android and iOS.
   Never breaks the app.
 version: 0.1.0
-repository: https://github.com/obsserva/observa-sdks
+repository: https://github.com/obsserva/observa-sdk
 publish_to: none
 
 environment:

@@ -24,7 +24,7 @@ OBSERVA_ENDPOINT=https://observa.yourcompany.com
 
 ## 2. Install
 
-The SDK is published on [JitPack](https://jitpack.io/#obsserva/observa-sdks): no account or token needed.
+The SDK is published on [JitPack](https://jitpack.io/#obsserva/observa-sdk): no account or token needed.
 
 Maven: add JitPack once, then the dependency:
 
@@ -37,7 +37,7 @@ Maven: add JitPack once, then the dependency:
 </repositories>
 
 <dependency>
-  <groupId>com.github.obsserva.observa-sdks</groupId>
+  <groupId>com.github.obsserva.observa-sdk</groupId>
   <artifactId>observa-java</artifactId>
   <version>0.4.0</version>
 </dependency>
@@ -51,12 +51,12 @@ repositories {
     maven("https://jitpack.io")
 }
 dependencies {
-    implementation("com.github.obsserva.observa-sdks:observa-java:0.4.0")
+    implementation("com.github.obsserva.observa-sdk:observa-java:0.4.0")
 }
 ```
 
 The Java code is in the package `com.integralways.observa.sdk`. Each version's jars are also attached to its
-[GitHub release](https://github.com/obsserva/observa-sdks/releases); `observa-java` needs no other library, so the jar
+[GitHub release](https://github.com/obsserva/observa-sdk/releases); `observa-java` needs no other library, so the jar
 alone is enough. To work on the SDK itself: `mvn -f java install` puts `0.5.0-SNAPSHOT` in your local Maven repository.
 
 What changed in each version: [CHANGELOG.md](CHANGELOG.md).

@@ -4,7 +4,7 @@
     <modelVersion>4.0.0</modelVersion>
 
     <parent>
-        <groupId>com.github.obsserva.observa-sdks</groupId>
+        <groupId>com.github.obsserva.observa-sdk</groupId>
         <artifactId>observa-java-sdks</artifactId>
         <version>0.5.0-SNAPSHOT</version>
     </parent>

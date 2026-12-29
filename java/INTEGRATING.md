@@ -30,7 +30,7 @@ subject → your user table → its id).
 ```xml
 <!-- with the JitPack repository: https://jitpack.io -->
 <dependency>
-  <groupId>com.github.obsserva.observa-sdks</groupId>
+  <groupId>com.github.obsserva.observa-sdk</groupId>
   <artifactId>observa-spring-boot-starter</artifactId>
   <version>0.1.0</version>
 </dependency>
