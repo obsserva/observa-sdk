@@ -34,14 +34,14 @@ Use only the publishable key in an app. Anyone can read the keys inside an app, 
 
 ## 2. Install
 
-In Xcode, **File → Add Package Dependencies…**, enter `https://github.com/obsserva/observa-sdks` and choose a release
+In Xcode, **File → Add Package Dependencies…**, enter `https://github.com/obsserva/observa-sdk` and choose a release
 (e.g. **Up to Next Major Version** from the release you want). Add the **Observa** library to your app target.
 
 With a `Package.swift`:
 
 ```swift
-.package(url: "https://github.com/obsserva/observa-sdks", from: "<release>"),
-// and in your target: .product(name: "Observa", package: "observa-sdks")
+.package(url: "https://github.com/obsserva/observa-sdk", from: "<release>"),
+// and in your target: .product(name: "Observa", package: "observa-sdk")
 ```
 
 ## 3. Start

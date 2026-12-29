@@ -14,7 +14,7 @@ One tag releases everything: the Java SDK and Spring Boot starter (with the tag 
      the tag with the tag as its version.
    - **Web:** `web/package.json` and `SDK_VERSION` in `web/src/client.ts` are the same. The install lines and the
      script tag name the new release, e.g. `releases/download/0.3.0/observa-web-0.7.0.tgz` and
-     `observa-sdks@0.3.0/web/browser/observa.js`.
+     `observa-sdk@0.3.0/web/browser/observa.js`.
    - **React Native:** `react-native/package.json` and `SDK_VERSION` in `react-native/src/client.ts` are the same,
      and the install line names the new release.
    - **Android:** `SDK_VERSION` in `android/observa-android/src/main/kotlin/.../ObservaClient.kt` is the version in
@@ -35,8 +35,8 @@ git tag -a 0.3.0 -m "Release 0.3.0" && git push origin 0.3.0
 
 ## After the tag
 
-1. **JitPack:** open `https://jitpack.io/#obsserva/observa-sdks/0.3.0` and press *Get it*. The build log must end in
-   success, and `https://jitpack.io/com/github/obsserva/observa-sdks/observa-java/0.3.0/observa-java-0.3.0.pom` must
+1. **JitPack:** open `https://jitpack.io/#obsserva/observa-sdk/0.3.0` and press *Get it*. The build log must end in
+   success, and `https://jitpack.io/com/github/obsserva/observa-sdk/observa-java/0.3.0/observa-java-0.3.0.pom` must
    answer 200.
 2. **The files:**
    ```sh
@@ -51,7 +51,7 @@ git tag -a 0.3.0 -m "Release 0.3.0" && git push origin 0.3.0
    - the Android library, `android/observa-android/build/outputs/aar/observa-android-release.aar`
      (`cd android && ./gradlew :observa-android:assembleRelease`).
 4. **Check as a stranger would**, with no token and a fresh cache:
-   - **iOS:** a new Swift package that depends on `https://github.com/obsserva/observa-sdks` `from: "<tag>"` resolves
+   - **iOS:** a new Swift package that depends on `https://github.com/obsserva/observa-sdk` `from: "<tag>"` resolves
      and builds (`swift build`);
    - **Flutter:** a new app (`flutter create`) with the git dependency at the tag runs `flutter pub get`;
    - **Java:** a fresh Maven cache (`-Dmaven.repo.local=…`) builds `java/examples/quickstart` from JitPack;

@@ -43,7 +43,7 @@ dependencies {
 publishing {
     publications {
         register<MavenPublication>("release") {
-            groupId = "com.github.obsserva.observa-sdks"
+            groupId = "com.github.obsserva.observa-sdk"
             artifactId = "observa-android"
             version = project.version.toString()
             afterEvaluate { from(components["release"]) }

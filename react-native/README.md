@@ -35,10 +35,10 @@ Use only the publishable key in an app. Anyone can read the keys inside an app, 
 ## 2. Install
 
 The SDK is not on the public npm registry yet. Install it from its file on the
-[GitHub release](https://github.com/obsserva/observa-sdks/releases), together with a storage for the phone:
+[GitHub release](https://github.com/obsserva/observa-sdk/releases), together with a storage for the phone:
 
 ```sh
-npm install https://github.com/obsserva/observa-sdks/releases/download/0.4.0/observa-react-native-0.1.0.tgz
+npm install https://github.com/obsserva/observa-sdk/releases/download/0.4.0/observa-react-native-0.1.0.tgz
 npx expo install @react-native-async-storage/async-storage   # or: npm install @react-native-async-storage/async-storage
 ```
 

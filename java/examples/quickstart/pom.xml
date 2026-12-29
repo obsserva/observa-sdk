@@ -25,7 +25,7 @@
 
     <dependencies>
         <dependency>
-            <groupId>com.github.obsserva.observa-sdks</groupId>
+            <groupId>com.github.obsserva.observa-sdk</groupId>
             <artifactId>observa-java</artifactId>
             <version>0.4.0</version>
         </dependency>

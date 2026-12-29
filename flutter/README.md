@@ -41,7 +41,7 @@ The package is not on pub.dev yet. Add it from this repository, at a release tag
 dependencies:
   observa_flutter:
     git:
-      url: https://github.com/obsserva/observa-sdks
+      url: https://github.com/obsserva/observa-sdk
       path: flutter
       ref: <release>
 ```

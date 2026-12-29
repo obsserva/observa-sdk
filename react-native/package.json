@@ -30,10 +30,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/obsserva/observa-sdks.git",
+    "url": "git+https://github.com/obsserva/observa-sdk.git",
     "directory": "react-native"
   },
-  "homepage": "https://github.com/obsserva/observa-sdks/tree/main/react-native",
+  "homepage": "https://github.com/obsserva/observa-sdk/tree/main/react-native",
   "peerDependenciesMeta": {
     "@types/react": {
       "optional": true

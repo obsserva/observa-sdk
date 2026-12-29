@@ -88,10 +88,10 @@ words they agreed to. Both SDKs have a `consent` call for this (examples below).
 
 ### Install
 
-Install it from its file on the [GitHub release](https://github.com/obsserva/observa-sdks/releases):
+Install it from its file on the [GitHub release](https://github.com/obsserva/observa-sdk/releases):
 
 ```sh
-npm install https://github.com/obsserva/observa-sdks/releases/download/0.3.0/observa-web-0.7.0.tgz
+npm install https://github.com/obsserva/observa-sdk/releases/download/0.3.0/observa-web-0.7.0.tgz
 ```
 
 Your `package.json` then says `"@observa/web": "https://…/observa-web-0.7.0.tgz"`. Imports are
@@ -102,7 +102,7 @@ It has no dependencies, is about 7 KB gzipped, and ships as an ES module with Ty
 **A page with no build tool** needs only one tag, which starts the SDK by itself:
 
 ```html
-<script src="https://cdn.jsdelivr.net/gh/obsserva/observa-sdks@0.3.0/web/browser/observa.js"
+<script src="https://cdn.jsdelivr.net/gh/obsserva/observa-sdk@0.3.0/web/browser/observa.js"
         data-key="pk_prod_…" data-endpoint="https://observa.yourcompany.com"></script>
 ```
 
@@ -159,7 +159,7 @@ not set email or phone: anyone could type someone else's. Your server sends thos
 
 ### Install
 
-Both are published on [JitPack](https://jitpack.io/#obsserva/observa-sdks), with no account or token needed. Add the
+Both are published on [JitPack](https://jitpack.io/#obsserva/observa-sdk), with no account or token needed. Add the
 JitPack repository once:
 
 ```xml
@@ -175,8 +175,8 @@ JitPack repository once:
 
 | You have | Add |
 |---|---|
-| Spring Boot 2.7, 3 or 4 | `com.github.obsserva.observa-sdks:observa-spring-boot-starter:0.4.0` |
-| Any other Java 8+ application | `com.github.obsserva.observa-sdks:observa-java:0.4.0` |
+| Spring Boot 2.7, 3 or 4 | `com.github.obsserva.observa-sdk:observa-spring-boot-starter:0.4.0` |
+| Any other Java 8+ application | `com.github.obsserva.observa-sdk:observa-java:0.4.0` |
 
 Neither brings any other library into your application. The Java code is in the packages `com.integralways.observa.*`.
 
